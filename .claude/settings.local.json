@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "PowerShell(ls *)",
+      "PowerShell(Get-ChildItem -Path \"D:\\\\Projects\\\\Promacor\" -Force | Where-Object {$_.PSIsContainer -eq $false} | Select-Object Name)"
+    ]
+  }
+}
